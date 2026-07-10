@@ -1,0 +1,23 @@
+artifact_path: /Users/satyaprakash/Documents/GitHub/day208mlflow/mlruns/1/models/m-55fdabee82b2464aab1ec6e354242cbc/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.6
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-55fdabee82b2464aab1ec6e354242cbc
+model_size_bytes: 1824696
+model_uuid: m-55fdabee82b2464aab1ec6e354242cbc
+prompts: null
+run_id: f53ec862c1be4d1bb375d0a738971459
+utc_time_created: '2026-07-10 20:04:29.076535'
